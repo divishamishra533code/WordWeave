@@ -6,6 +6,12 @@ Unlike traditional turn-based word games, WordWeave is built on a simultaneous g
 
 ---
 
+## Status
+
+Actively under development. Core gameplay and multiplayer engine are functional.
+
+---
+
 ## Features
 
 ### Multiplayer Modes
@@ -90,8 +96,7 @@ Unlike traditional turn-based word games, WordWeave is built on a simultaneous g
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/wordweave.git
-cd wordweave
+git clone https://github.com/divishamishra533code/WordWeave.git
 ```
 
 ### Run the Server
